@@ -1,0 +1,15 @@
+{
+  "name": "test-jenkins-dew-backend",
+  "version": "1.0.0",
+  "description": "Minimal Express API for Jenkins multibranch + VPS deploy test",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

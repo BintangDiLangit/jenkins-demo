@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  backend:
+    image: test-jenkins-dew-backend:latest
+    container_name: test-jenkins-dew-backend-dev
+    restart: always
+    environment:
+      - NODE_ENV=development
+      - PORT=5001
+    ports:
+      - "5002:5001"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:5001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
